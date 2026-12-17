@@ -128,7 +128,11 @@ for accepting contributions from the community.
 
 **Get involved:** Contact [Dominic Kempf](mailto:dominic.kempf@iwr.uni-heidelberg.de) to contribute. Content contributions are also welcome directly in the [forschungssoftware.info repository](https://github.com/DE-RSE/forschungssoftware.info) via issues or pull requests.
 
+### Computational Humanities <small>Lead: [Jan Küster](mailto:jkuester@uni-bremen.de)</small>
 
+> The goal of this working group is to bring together activities and discussions in the Computational Humanities, collect tools and methods, consolidate shared and divergent perspectives, and develop position papers. To this end, it works closely with the DH-RSE Working Group (from the Digital Humanities community), the CAA SIG SSLA of CAA International / CAA e.V. (for the German-speaking context), and Research Software Engineers (RSEs) from the Social Sciences. Ideally, it serves as a point of convergence for these communities
+
+**Get involved:** Contact [Jan Küster](mailto:jkuester@uni-bremen.de) or [Florian Thiery](florian.thiery@leiza.de) to join the group.
 
 ## Former and Inactive Working Groups
 

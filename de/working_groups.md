@@ -127,6 +127,13 @@ Rahmen um Community-Contributions anzunehmen.
 
 **Mitmachen:** Kontaktiere [Dominic Kempf](mailto:dominic.kempf@iwr.uni-heidelberg.de) um mitzuarbeiten. Inhaltliche Beiträge können auch gerne direkt im [forschungsdaten.info Repository](https://github.com/DE-RSE/forschungssoftware.info) per Issue/Pull Request gemacht werden.
 
+### Computational Humanities <small>Leitung: [Jan Küster](mailto:jkuester@uni-bremen.de)</small>
+
+> Ziel dieses Arbeitskreises ist es, die Aktivitäten und Diskussionen in den Computational Humanities zusammenzführen, Tools und Methoden zu sammeln, gemeinsame und disjunkte Positionen zu bündeln, Positionspapiere zu verfassen.
+> Dafür arbeitet er eng mit der AG DH-RSE (aus dem Bereich der DH), der CAA SIG SSLA der CAA International / CAA e.V. (für den deutschen Raum) sowie den RSEs aus den Social Sciences zusammen und bildet im Idealfall die Schnittmenge.
+
+**Mitmachen:** Kontaktiere [Jan Küster](mailto:jkuester@uni-bremen.de) oder [Florian Thiery](florian.thiery@leiza.de) um in den Arbeitskreis mit aufgenommen zu werden.
+
 ## Ehemalige und inaktive Arbeitskreise
 
 Die folgenden Arbeitskreise haben ihre Aufgaben abgeschlossen oder sind aktuell nicht aktiv.
